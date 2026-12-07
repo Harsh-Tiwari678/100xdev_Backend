@@ -69,5 +69,29 @@ function servecoffe(item:coffeorder|string){
     return `serving custom chai ${item}`
 }
 
+// types jab hum khudke bnate hai to ham usme khudhke types bhi bna skate hai 
 
+type ColdCoffee  = {type : "Cold" , sugarlevel  : "number"}  // here the outer type is the keyword and the inner type is a varible and we can give it any value 
+type StawCofeee = {type : "starw" , sugarlevel  : "number"}
+type  HotCofeee = {type : "hot" , sugarlevel  : "number"}
+
+
+// we can assign these types also to another tyoe 
+
+type coffee = ColdCoffee | StawCofeee | HotCofeee
+
+function makecoffe(order:coffee){
+    switch(order.type){
+        case "Cold":
+            return `the cold coffe is ready`
+    }
+      switch(order.type){
+        case "hot":
+            return `the hot  coffe is ready`
+    }
+      switch(order.type){
+        case "starw":
+            return `the straw coffe is ready`
+    }
+}
 
