@@ -49,7 +49,7 @@ type coffeorder= {
 }
 
 
-function isCoffeOrder(obj:any):obj is coffeorder{  // jo value retrun hogi confiremed tyoe chaiorder hi hoga 
+function isCoffeOrder(obj:any):obj is coffeorder{  // jo value retrun hogi confiremed tyoe coffeorder hi hoga 
 return(
     typeof obj ==="object" &&
     obj!= null &&
