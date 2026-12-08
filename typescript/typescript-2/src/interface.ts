@@ -15,5 +15,18 @@ function serveChai(order:ChaiOrder){
 }
 
 
+interface Tearecipe  {
+    milk : number,
+    water : number
+}
 
+
+interface cupsize {
+    size : 'large' | 'small'
+}
+
+
+class chai implements cupsize{
+    size : 'large' | 'small'   = "large"
+}
 
