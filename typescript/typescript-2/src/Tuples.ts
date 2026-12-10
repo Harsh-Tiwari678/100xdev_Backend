@@ -19,3 +19,5 @@ const tea : [string  , string , ...string[]]  = [
     "Masala Tea"
 ]
 
+tea.push("Aadi");
+console.log(tea)
