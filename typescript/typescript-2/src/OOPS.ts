@@ -87,5 +87,59 @@ class Movie{
 }
 
 const  newMovie = new Movie();
-newMovie.Price = -900;
+newMovie.Price = 900;
 console.log(newMovie.Price)
+
+
+// static ----
+
+class Moviee{
+    static theatername = "PVR Star mall"
+
+    constructor(public flavour: string){}
+
+}
+
+console.log(Moviee.theatername) // CAN ACCES THIS ON THE CLASS NOT ON THE OJECTS 
+
+
+
+class Math {
+    static readonly pi = 3.14
+
+    static square(n:number):number{
+        return n*n
+    }
+
+
+}
+
+console.log(Math.square(4))
+
+
+// Inheritance -------
+
+class User{
+    constructor(public name : string){}
+
+    public login():string{
+        return `${this.name} is succesfully logged in `
+    }
+
+}
+
+
+class Admin extends User{
+    constructor(public name: string , public permissions : string[]){
+        super(name);
+    }
+
+    deleteUser(target:string):string{
+        return `${this.name} deleted ${target}`
+    }
+}
+
+const admin = new Admin('Harsh', ["Deletd" , "Ban"]);
+console.log(admin.login())
+console.log(admin.deleteUser("Spammer"))
+
